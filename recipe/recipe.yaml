@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-replicate
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_replicate-${{ version }}.tar.gz
-  sha256: 3e203a97d90f475161e32815dc5f2db94422acda7f199e5800d817422a996197
+  sha256: 533c6e59d05f25f5ab03eff5a827bdad9bbaabff453c27b07492939a2446dc4a
 
 build:
   number: 0
